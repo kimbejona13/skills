@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json.schemastore.org/claude-marketplace.json",
+  "name": "skills",
+  "owner": {
+    "name": "kimbejona13"
+  },
+  "metadata": {
+    "description": "The open agent skills ecosystem"
+  },
+  "plugins": [
+    {
+      "name": "find-skills",
+      "source": "./",
+      "description": "Helps users discover and install agent skills.",
+      "version": "1.11.0",
+      "license": "MIT",
+      "homepage": "https://skills.sh/",
+      "repository": "https://github.com/kimbejona13/skills",
+      "keywords": [
+        "skills",
+        "discovery",
+        "agent-skills"
+      ],
+      "skills": [
+        "./skills/find-skills"
+      ]
+    }
+  ]
+}
