@@ -52,3 +52,7 @@ bin/_chunks/
 bin/cli-wrapper.mjs
 bin/cli.d.mts
 .cli-preview-out/
+
+!.github/skills/
+!.github/skills/find-skills/
+!.github/skills/find-skills/SKILL.md
